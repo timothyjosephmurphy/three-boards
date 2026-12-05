@@ -1,0 +1,67 @@
+{
+  "config": {
+    "seed": 7,
+    "mapId": "ground",
+    "durationTicks": 400
+  },
+  "script": [
+    {
+      "tick": 0,
+      "player": 0,
+      "seq": 1,
+      "type": "move",
+      "unitId": 4,
+      "dest": 17
+    },
+    {
+      "tick": 0,
+      "player": 0,
+      "seq": 2,
+      "type": "move",
+      "unitId": 3,
+      "dest": 16
+    },
+    {
+      "tick": 0,
+      "player": 1,
+      "seq": 1,
+      "type": "move",
+      "unitId": 8,
+      "dest": 17
+    },
+    {
+      "tick": 0,
+      "player": 0,
+      "seq": 3,
+      "type": "build",
+      "piece": "levy"
+    },
+    {
+      "tick": 40,
+      "player": 1,
+      "seq": 2,
+      "type": "build",
+      "piece": "observer"
+    },
+    {
+      "tick": 80,
+      "player": 0,
+      "seq": 4,
+      "type": "move",
+      "unitId": 1,
+      "dest": 17
+    }
+  ],
+  "hashes": {
+    "0": "8c4be6d4",
+    "1": "47f9bf51",
+    "30": "8bc6b2c9",
+    "50": "151abce2",
+    "100": "c212d9a1",
+    "200": "92ad8370",
+    "400": "bdbcfbc2"
+  },
+  "finalTick": 400,
+  "winner": 0,
+  "standing": [530, 425]
+}
